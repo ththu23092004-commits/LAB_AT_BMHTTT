@@ -1,1 +1,6 @@
-
+Họ và Tên: Cao Tống Thiên Thư
+Mã số sinh viên: 1150070041
+Lớp: 11_ĐH_TMĐT
+Tên bài lab: LAB 4 – Trao đổi khóa Diffie-Hellman và TCP Socket.
+Nội dung đã thực hiện: Trong bài Lab 4, em đã tìm hiểu và thực hành thuật toán trao đổi khóa Diffie-Hellman giữa hai bên Alice và Bob. Em thực hiện tạo khóa, trao đổi khóa công khai, tạo khóa bí mật chung và kiểm tra dấu vân tay SHA-256. Bên cạnh đó, em còn thực hiện mã hóa, giải mã bằng DES và xây dựng chương trình giao tiếp giữa Client và Server bằng TCP Socket kết hợp thuật toán AES-GCM. Em cũng thiết kế giao diện bằng Java Swing và thực hiện kết nối chương trình với SQL Server để lưu trữ lịch sử hoạt động.
+Kết quả thực hiện: Sau khi hoàn thành, em đã xây dựng và chạy được các giao diện chính của chương trình. Alice và Bob có thể thực hiện trao đổi khóa, tạo khóa bí mật chung. Phần Socket Client và Server kết nối thành công, Client gửi thông điệp và Server nhận, giải mã được nội dung ban đầu. Hai bên có dấu vân tay khóa AES giống nhau. Ngoài ra, em đã kết nối được chương trình với SQL Server và kiểm tra việc lưu dữ liệu vào bảng lịch sử hoạt động. Qua bài thực hành, em hiểu rõ hơn về cách trao đổi khóa, mã hóa dữ liệu và giao tiếp giữa Client và Server trong thực tế.
