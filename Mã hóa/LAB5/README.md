@@ -1,1 +1,6 @@
-
+Họ và Tên: Cao Tống Thiên Thư
+Mã số sinh viên: 1150070041
+Lớp: 11_ĐH_TMĐT
+Tên bài lab: LAB 5 – CÁC HÀM BĂM, CHỨNG CHỈ SỐ VÀ BCRYPT
+Nội dung đã thực hiện: Thực hiện xây dựng chương trình ứng dụng Java bằng NetBeans, kết hợp SQL Server để tìm hiểu và thực hành các thuật toán băm. Nội dung gồm sử dụng MD5, SHA-1, SHA-256, SHA-512 để tạo giá trị băm cho văn bản; sử dụng SHA-256 để kiểm tra tính toàn vẹn của tệp tin; tạo chứng chỉ số X.509 bằng RSA 2048 bit và SHA256withRSA; sử dụng BCrypt để băm và xác minh mật khẩu. Ngoài ra, xây dựng các giao diện chức năng bằng Java Swing, tạo menu chính để quản lý các bài thực hành, kết nối SQL Server và lưu trữ lịch sử băm, thông tin chứng chỉ, tài khoản người dùng.
+Kết quả thực hiện: Đã xây dựng và chạy được các chức năng theo yêu cầu bài lab. Chương trình tạo được giá trị băm bằng các thuật toán MD5 và SHA, kiểm tra tính toàn vẹn của tệp với kết quả MATCH và MISMATCH, tạo và xuất chứng chỉ X.509 thành công. Chứng chỉ được kiểm tra bằng công cụ certutil của Windows, xác nhận thuật toán SHA256withRSA và khóa công khai RSA 2048 bit. Chức năng BCrypt thực hiện băm mật khẩu bằng salt ngẫu nhiên và lưu chuỗi mật khẩu đã băm vào SQL Server. Các dữ liệu lịch sử băm, tài khoản BCrypt và chứng chỉ được lưu vào ba bảng HashHistory, PasswordUsers và CertificateHistory. Qua đó, hoàn thành việc thực hành các thuật toán băm, kiểm tra tính toàn vẹn dữ liệu và ứng dụng bảo mật mật khẩu.
