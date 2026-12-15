@@ -1,1 +1,6 @@
-
+Họ và Tên: Cao Tống Thiên Thư
+Mã số sinh viên: 1150070041
+Lớp: 11_ĐH_TMĐT
+Tên bài lab: LAB 06 – Thực hành Python với Scapy và giám sát mạng
+Nội dung đã thực hiện: Em đã cài đặt môi trường Python, thư viện Scapy và Npcap để phục vụ quá trình thực hành. Tiến hành xây dựng Web Server bằng Python, sử dụng Scapy để quét thiết bị trong mạng nội bộ và xác định địa chỉ IP, MAC của Gateway. Thực hiện bắt gói TCP trên giao diện Loopback, kiểm tra trạng thái các cổng mạng trước và sau khi dừng Web Server. Ngoài ra, em còn thực hiện bắt các gói ICMP Echo Request và Echo Reply, thay đổi payload của gói tin và lưu kết quả thành file PCAP.
+Kết quả thực hiện: Em đã hoàn thành các nội dung thực hành từ bài 1 đến bài 5 của Lab 06. Các chương trình chạy được và cho kết quả theo yêu cầu. Em đã xác định được địa chỉ IP và MAC của Gateway, bắt được các gói TCP với đầy đủ ba bước bắt tay SYN, SYN ACK và ACK. Đồng thời, em kiểm tra được trạng thái cổng 8080 khi Web Server hoạt động và sau khi dừng. Đối với ICMP, em đã bắt được gói Echo Request và Echo Reply, thay đổi payload thành công và tạo được hai file PCAP. Qua bài thực hành, em hiểu rõ hơn cách sử dụng Python và các thư viện mạng để kiểm tra và phân tích gói tin.
